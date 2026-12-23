@@ -20,6 +20,3 @@ sin relación con la autora, sus herederos ni las editoriales.
   propios, hechos a partir de lo que dice el texto.
 - [Leaflet](https://leafletjs.com/): BSD de dos cláusulas
   (`LICENSE-leaflet.txt`).
-
-Cada página enlaza una versión para imprimir (PDF, papel carta), en `pdf/`.
-Esa versión muestra todos los lugares, no solo los ya leídos.
